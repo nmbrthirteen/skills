@@ -23,14 +23,7 @@ Working code is free. Craft UI is the judgment layer after it: concentric radius
 ## Install
 
 ```bash
-git clone https://github.com/nmbrthirteen/craft-ui.git ~/.agents/skills/craft-ui
-```
-
-Symlink if needed:
-
-```bash
-mkdir -p ~/.claude/skills
-ln -s ~/.agents/skills/craft-ui ~/.claude/skills/craft-ui
+npx skills add nmbrthirteen/skills --skill craft-ui
 ```
 
 Invoke as `/craft-ui`, or let it trigger on design and polish work.
@@ -38,10 +31,8 @@ Invoke as `/craft-ui`, or let it trigger on design and polish work.
 ## Update
 
 ```bash
-cd ~/.agents/skills/craft-ui && git pull
+npx skills update craft-ui
 ```
-
-The skill loads straight from that directory, so an update is live right away. A symlink into `~/.claude/skills/` keeps working after a pull.
 
 ## Credits
 
