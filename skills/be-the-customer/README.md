@@ -5,7 +5,7 @@ An agent skill that uses your app as your real customers would, finds where they
 ## Install
 
 ```bash
-npx skills add nmbrthirteen/skills --skill be-the-customer
+npx skills@latest add nmbrthirteen/skills --skill be-the-customer
 ```
 
 Run `/be-the-customer`, optionally with a customer type and flow: `/be-the-customer busy receptionist, booking flow`.

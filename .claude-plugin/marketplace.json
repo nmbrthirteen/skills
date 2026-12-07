@@ -1,0 +1,15 @@
+{
+  "name": "nmbrthirteen",
+  "description": "Nika Siradze's agent skills for UI craft, customer walkthroughs and security reports.",
+  "owner": {
+    "name": "Nika Siradze",
+    "url": "https://nikusha.com"
+  },
+  "plugins": [
+    {
+      "name": "nika",
+      "source": "./",
+      "description": "Agent skills for UI craft, customer walkthroughs and security reports."
+    }
+  ]
+}

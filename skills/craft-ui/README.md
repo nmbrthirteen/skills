@@ -23,7 +23,7 @@ Working code is free. Craft UI is the judgment layer after it: concentric radius
 ## Install
 
 ```bash
-npx skills add nmbrthirteen/skills --skill craft-ui
+npx skills@latest add nmbrthirteen/skills --skill craft-ui
 ```
 
 Invoke as `/craft-ui`, or let it trigger on design and polish work.
@@ -46,4 +46,4 @@ Craft UI stands on work worth reading on its own:
 
 ## License
 
-MIT. See [LICENSE](./LICENSE).
+MIT. See [LICENSE](../../LICENSE).

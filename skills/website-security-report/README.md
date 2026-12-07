@@ -8,7 +8,7 @@ controls it enforces, with every number traced to a line of code.
 ## Install
 
 ```bash
-npx skills add nmbrthirteen/skills --skill website-security-report
+npx skills@latest add nmbrthirteen/skills --skill website-security-report
 ```
 
 Or copy the `website-security-report` folder into `~/.claude/skills/`.
