@@ -1,0 +1,14 @@
+[
+  {
+    "skills": ["write-copy"],
+    "query": "Rewrite our landing page hero, empty states, and error toasts for our cron monitoring tool.",
+    "files": ["Marketing hero component and dashboard job-table empty and error states"],
+    "expected_behavior": [
+      "Eliminates em dashes, en dashes, hype words (seamless, effortless, 10x, supercharge), hedging, and uppercase eyebrow kickers",
+      "Keeps every sentence to one idea in 20 words or fewer using active voice with the subject first",
+      "Structures the hero with a concrete mechanism headline, optional 2-line subhead, and one outcome-named primary CTA in sentence case",
+      "Writes operator UI empty states naming what appears plus one filling action, and errors naming what failed plus the exact next step",
+      "Avoids antithesis ('X, not Y'), staccato fragments, padded rule-of-three lists, trailing rationales, and section subtitles"
+    ]
+  }
+]

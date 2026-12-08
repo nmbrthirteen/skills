@@ -1,6 +1,6 @@
 {
   "name": "nmbrthirteen",
-  "description": "Nika Siradze's agent skills for UI craft, customer walkthroughs and security reports.",
+  "description": "Nika Siradze's agent skills for UI craft, design systems, CI speed, copywriting, customer walkthroughs, and security reports.",
   "owner": {
     "name": "Nika Siradze",
     "url": "https://nikusha.com"
@@ -9,7 +9,7 @@
     {
       "name": "nika",
       "source": "./",
-      "description": "Agent skills for UI craft, customer walkthroughs and security reports."
+      "description": "Agent skills for UI craft, design systems, CI speed, copywriting, customer walkthroughs, and security reports."
     }
   ]
 }

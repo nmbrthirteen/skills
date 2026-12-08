@@ -34,7 +34,7 @@ Join clauses with a comma, a period, or a colon, or split them into two sentence
 
 ## State what it is
 
-Define the product directly, or let a concrete detail carry it. Stacked negations ("No streaks. No badges. Just focus.") and positioning by contrast ("Built for one wallet, not a finance team") sound profound and say little.
+Write one idea per sentence in 20 words or fewer, using active voice with the subject first. Define the product directly, or let a concrete detail carry it. Stacked negations ("No streaks. No badges. Just focus."), positioning by contrast ("Built for one wallet, not a finance team"), staccato fragments, metaphor pairs, trailing rationales, and section subtitles under headings read as generated.
 
 - Before: the three-negation build to "just the next twenty-five minutes".
 - After: "One timer, twenty-five minutes, then you're done."

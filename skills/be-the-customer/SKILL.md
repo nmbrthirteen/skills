@@ -8,11 +8,11 @@ Use the product the way its real customers would, notice where they get stuck, a
 
 ## 1. Know the customers
 
-Read `CUSTOMER.md` at the repo root. If it's missing, build it from the customers named in the argument plus the README, `GLOSSARY.md`, landing copy, pricing, roles, onboarding, seed data and issues. Use the shape in [PERSONA.md](PERSONA.md), one section per customer type. Tag each line `evidence` or `guess` and keep going.
+Read `CUSTOMER.md` at the repo root. If it's missing, draft personas into an untracked scratch file (never a tracked repo file unless asked) from the customers named in the argument plus the README, `GLOSSARY.md`, landing copy, pricing, roles, onboarding, seed data and issues. Use the shape in [PERSONA.md](PERSONA.md), one section per customer type. Tag each line `evidence` or `guess` and keep going.
 
 ## 2. Set up a safe walk
 
-Point the dev server at a scratch database with seeded accounts for each customer type, and mock payments and email. Production data stays untouched. Run `git status` and stay out of files another session is editing.
+Point the dev server at a scratch database with seeded accounts for each customer type, and mock payments and email. Verify active env vars (`DATABASE_URL`, API hosts, payment keys, email and webhook targets) point to local or test endpoints before clicking any write action. Switch to a read-only walk and warn the user whenever only live production credentials exist. Run `git status` and stay out of files another session is editing.
 
 ## 3. Walk as them
 
@@ -28,4 +28,4 @@ Step out of the persona. Tie each hesitation to a trait ([TRAITS.md](TRAITS.md) 
 
 ## 5. Walk again and report
 
-Repeat the walk. A fix counts only when its hesitation is gone. Report in four parts: fixed worst first (customer, trait, before, after), found but not changed, not tested, and one question if a customer is still mostly guesses.
+Pass the project's typecheck, lint, and affected test suites after landing fixes, and remove temporary scratch files. Repeat the walk. A fix counts only when its hesitation is gone. Report in four parts: fixed worst first (customer, trait, before, after), found but not changed, not tested, and one question if a customer is still mostly guesses.

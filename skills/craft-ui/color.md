@@ -13,7 +13,7 @@ AAA (7:1 normal, 4.5:1 large) is worth it for long-form reading.
 
 Contrast failures hide in the prettiest light grays. Check these first:
 
-- **Muted and placeholder text.** Placeholders such as `$0.00` still need 4.5:1, and a visible label still sits above them.
+- **Muted text and hints.** Secondary text needs 4.5:1. Omit placeholders when a visible label suffices, and move required format hints (`$0.00`) into persistent 4.5:1 helper text so empty inputs stay unmistakably blank.
 - **Gray text on a colored background.** Use a darker shade of the background's own hue, or ink tinted toward it.
 - **White text on a mid-tone accent.** Many greens, teals, and oranges fail 4.5:1 with white. Darken the fill or switch the label to dark ink. Measure it.
 - **Text over images or gradients.** Contrast holds over the lightest part of the image, with a scrim when needed.

@@ -30,7 +30,7 @@ Every button has a hover that feels alive and a press that confirms the tap:
   .button:hover { background-color: var(--accent-hover); }
   .button:hover .button-arrow { translate: 2px 0; }
 }
-.button:active:not(:disabled) { scale: 0.96; }
+.button:active:not(:disabled) { scale: calc(1 - 0.04 * var(--motion-travel, 1)); }
 .button-arrow { transition: translate var(--motion-fast) var(--ease-out); }
 ```
 

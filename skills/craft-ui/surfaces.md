@@ -143,7 +143,7 @@ Pure black and white stay neutral. A palette near-black (slate-900, `#0a0a0a`) o
 Interactive elements get at least a 40×40px hit region, 44×44 on touch for WCAG. When the visible control is smaller, grow the hit area with a pseudo-element so the layout stays put:
 
 ```tsx
-<button className="relative size-5 after:absolute after:top-1/2 after:left-1/2 after:size-10 after:-translate-1/2">
+<button className="relative size-5 after:absolute after:-inset-2.5">
   <CheckIcon />
 </button>
 ```
@@ -160,4 +160,5 @@ Every layout adapts from mobile to desktop. Build mobile-first, and use containe
 - Flex children that must shrink get `min-width: 0`. Icons, avatars, and fixed controls keep their size.
 - Tables that cannot reflow scroll horizontally inside their container, with headers on one line.
 - Full-bleed media clips at the section (`overflow-x: clip`) so the page never scrolls sideways.
+- Viewport-height shells use `100dvh` or `100svh` over `100vh`, and fixed bars or sheets pad `env(safe-area-inset-*)`.
 - Check narrow (375px), medium (768px), and desktop (1280px) before shipping.

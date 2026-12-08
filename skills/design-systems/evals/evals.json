@@ -1,0 +1,14 @@
+[
+  {
+    "skills": ["design-systems"],
+    "query": "Set up a shared UI primitive layer so agents stop hardcoding hex colors and importing raw Radix primitives in feature code.",
+    "files": ["A TypeScript React codebase with components/ui wrappers, Tailwind tokens, and ESLint flat config"],
+    "expected_behavior": [
+      "Types variant, size, and tone props as narrow string-literal unions rather than bare string",
+      "Defines semantic role tokens (surface-raised, text-muted) and keeps raw palette ramps inside the theme layer only",
+      "Adds ESLint rules banning raw hex literals, arbitrary Tailwind bracket values, and direct @radix-ui imports outside components/ui",
+      "Wires the lint and type checks into CI so violations fail the build and block merge",
+      "Documents each primitive beside its source and verifies the lint gate fails on a deliberate violation probe before cleaning up"
+    ]
+  }
+]

@@ -1,0 +1,24 @@
+[
+  {
+    "skills": ["craft-ui"],
+    "query": "Redesign our SaaS analytics dashboard and marketing hero so it stops looking AI-generated.",
+    "files": ["A React and Tailwind web app with purple gradients, uppercase pill kickers, nested cards, and transition-all classes"],
+    "expected_behavior": [
+      "Reads existing project tokens and a representative component first, and separates brand register (hero) from product register (dashboard)",
+      "Removes generated-UI tells including uppercase kickers, gradient text, nested cards, and transition: all",
+      "Enforces 4.5:1 body contrast, 3:1 control contrast, concentric radii, 40x40 hit areas via after:-inset-2.5, and dark-mode surface rings",
+      "Uses named transition properties gated by prefers-reduced-motion and --motion-travel, plus 100dvh and safe-area insets on mobile shells",
+      "Checks the ship floor at 375px and 1280px across light and dark modes before reporting"
+    ]
+  },
+  {
+    "skills": ["craft-ui"],
+    "query": "Build a settings form with account deletion and billing limits.",
+    "files": ["A Tailwind v3 product app with existing CSS variables and form primitives"],
+    "expected_behavior": [
+      "Uses visible labels on every field, keeps inputs at 16px or larger on mobile, and puts format hints in 4.5:1 helper text instead of high-contrast placeholders",
+      "Keeps one primary button per view and styles account deletion as secondary until a dedicated confirmation step naming the object",
+      "Provides hover behind (hover: hover) and (pointer: fine), :focus-visible rings, pressed states, and width-stable loading labels"
+    ]
+  }
+]

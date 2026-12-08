@@ -15,10 +15,16 @@ const cells = (line) =>
     .split(/(?<!\\)\|/)
     .map((cell) => cell.replace(/\\\|/g, '|').trim())
 
-const rows = readFileSync(resolve(input), 'utf8')
-  .split('\n')
-  .filter((line) => line.startsWith('|') && !/^\|\s*:?-/.test(line))
-  .map(cells)
+const tableLines = []
+for (const rawLine of readFileSync(resolve(input), 'utf8').split('\n')) {
+  const line = rawLine.trimEnd()
+  if (line.startsWith('|')) {
+    if (!/^\|\s*:?-/.test(line)) tableLines.push(line)
+  } else if (tableLines.length > 0) {
+    break
+  }
+}
+const rows = tableLines.map(cells)
 
 const [header, ...body] = rows
 const column = (name) => header?.findIndex((cell) => cell.toLowerCase() === name) ?? -1
@@ -47,7 +53,8 @@ function locate(path, start, end) {
   return { line: text[first - 1].trim().slice(0, 140) }
 }
 
-const REFERENCE = /(?:^|[\s(`])((?:[\w@.-]+\/)*[\w@.-]+\.[A-Za-z][\w]*):(\d+)(?:-(\d+))?/g
+const FILE_NAME = '(?:Dockerfile(?:\\.[\\w.-]+)?|Caddyfile|Procfile|Jenkinsfile|Makefile|[\\w@.-]+\\.[A-Za-z][\\w]*)'
+const REFERENCE = new RegExp(`(?<!:\\/\\/)(?:^|[\\s(\`])((?:[\\w@.-]+\\/)*${FILE_NAME}):(\\d+)(?:-(\\d+))?`, 'g')
 
 let problems = 0
 const report = (tag, name, detail) => console.log(`${tag.padEnd(8)}${name}\n        ${detail}`)
@@ -72,8 +79,8 @@ for (const row of body) {
     }
     report('ok', name, `${match[1]}:${match[2]}  ${found.line}`)
   }
-  for (const [, path, start, end] of (row[enforcedAt] ?? '').matchAll(REFERENCE)) {
-    if (!path.includes('/')) continue
+  const enforcedText = (row[enforcedAt] ?? '').replace(/\b[a-z][a-z0-9+.-]*:\/\/\S+/gi, '')
+  for (const [, path, start, end] of enforcedText.matchAll(REFERENCE)) {
     const found = locate(path, start, end)
     if (found.problem) {
       problems += 1

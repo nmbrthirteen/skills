@@ -1,11 +1,11 @@
 {
   "name": "nika",
-  "description": "Agent skills for UI craft, customer walkthroughs and security reports.",
+  "description": "Agent skills for UI craft, design systems, CI speed, copywriting, customer walkthroughs, and security reports.",
   "author": {
     "name": "Nika Siradze",
     "url": "https://nikusha.com"
   },
   "repository": "https://github.com/nmbrthirteen/skills",
   "license": "MIT",
-  "keywords": ["design", "ui", "ux", "security", "design-engineering"]
+  "keywords": ["design", "ui", "ux", "design-systems", "ci", "copywriting", "security", "design-engineering"]
 }

@@ -38,17 +38,23 @@ export const SECTION_KINDS = Object.keys(bodies)
 
 const section = (entry) => `<section><h2>${inline(entry.title)}</h2>${bodies[entry.kind](entry)}</section>`
 
+const SAFE_COLOR_RE = /^(?:#[0-9a-fA-F]{3,8}|(?:rgb|hsl|oklch)a?\([0-9.,%\s/]+\))$/
+const SAFE_FONT_RE = /^[A-Za-z0-9 _.-]+$/
+
 const fontFaces = (fonts = []) =>
   fonts
     .map((font) => {
+      const family = SAFE_FONT_RE.test(font.family ?? '') ? font.family : 'Report Sans'
+      const weight = Number(font.weight) || 400
+      const style = font.style === 'italic' ? 'italic' : 'normal'
       const format = font.file.endsWith('.woff2') ? 'woff2' : font.file.endsWith('.woff') ? 'woff' : 'truetype'
-      return `@font-face{font-family:'${font.family}';font-weight:${font.weight ?? 400};font-style:${font.style ?? 'normal'};src:url('${pathToFileURL(font.file).href}') format('${format}')}`
+      return `@font-face{font-family:'${family}';font-weight:${weight};font-style:${style};src:url('${pathToFileURL(font.file).href}') format('${format}')}`
     })
     .join('')
 
 function styles(theme = {}) {
-  const ink = theme.ink ?? '#111214'
-  const family = theme.fontFamily ? `'${theme.fontFamily}',` : ''
+  const ink = SAFE_COLOR_RE.test(theme.ink ?? '') ? theme.ink : '#111214'
+  const family = theme.fontFamily && SAFE_FONT_RE.test(theme.fontFamily) ? `'${theme.fontFamily}',` : ''
   return `${fontFaces(theme.fonts)}
 :root{--ink:${ink};--text:#1b1d1f;--soft:#5f666a;--rule:#e3e5e6}
 @page{size:A4;margin:14mm 16mm 12mm}

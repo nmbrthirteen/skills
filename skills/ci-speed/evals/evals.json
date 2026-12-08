@@ -1,0 +1,24 @@
+[
+  {
+    "skills": ["ci-speed"],
+    "query": "Our GitHub Actions PR checks take 14 minutes. Make CI faster without breaking required branch protection checks.",
+    "files": ["A private repository running Vitest and Playwright in .github/workflows/ci.yml triggered only on pull_request"],
+    "expected_behavior": [
+      "Measures per-job and per-step durations across the last 5 green runs with gh run view --json jobs before editing YAML",
+      "Checks install logs for cold caches and adds a default-branch lockfile push trigger to seed the cache for new PRs",
+      "Sets explicit worker counts for 2-core private runners and shards the slowest test step across a matrix",
+      "Merges shard results in a final gate job keeping the original required status-check job name",
+      "Reports wall-clock minutes and billed runner minutes separately, noting whole-minute rounding across shards"
+    ]
+  },
+  {
+    "skills": ["ci-speed"],
+    "query": "Cut our monthly GitHub Actions bill on this private repo.",
+    "files": ["A monorepo workflow running full E2E suites on docs edits and leaving superseded PR runs active"],
+    "expected_behavior": [
+      "Adds concurrency cancellation so new pushes on a pull request cancel in-progress runs",
+      "Skips unaffected heavy jobs on non-code diffs and caps test failures to fail fast on broken builds",
+      "Evaluates shard counts against private-repo minute rounding so cost drops alongside wall time"
+    ]
+  }
+]

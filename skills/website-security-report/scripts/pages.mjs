@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 import { spawnSync } from 'node:child_process'
-import { mkdirSync, readdirSync, renameSync } from 'node:fs'
+import { mkdirSync, readdirSync, renameSync, rmSync } from 'node:fs'
 import { dirname, join, resolve } from 'node:path'
 import { fileURLToPath } from 'node:url'
 
@@ -13,6 +13,9 @@ if (!input) {
 const pdf = resolve(input)
 const folder = resolve(output ?? join(dirname(pdf), 'pages'))
 mkdirSync(folder, { recursive: true })
+for (const name of readdirSync(folder)) {
+  if (/^(?:page-\d+|raw.*)\.png$/.test(name)) rmSync(join(folder, name), { force: true })
+}
 
 const has = (command) => spawnSync(process.platform === 'win32' ? 'where' : 'which', [command]).status === 0
 const run = (command, args) => spawnSync(command, args, { encoding: 'utf8' })
