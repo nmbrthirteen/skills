@@ -56,6 +56,6 @@ Headings, buttons, labels, and menu items use sentence case: "Deploy a repo", "S
 On dashboards and tools, write for operators:
 
 - Labels name the object or action in the product's vocabulary: "Run", "Rollback".
-- Dense tables take short status strings: "Failed · retry".
+- Dense tables take short status strings: "Failed: retry".
 - Destructive confirmations name the object: "Delete job billing-sync?"
 - Empty and error copy keeps the product's voice. Landing-page tone stays on the landing page.

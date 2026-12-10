@@ -14,7 +14,7 @@ User direction wins. When an ask conflicts with the floor (they want gradient te
 1. **Route.** Match the ask to one row of the [intent map](#intent-map) and load only that row's files. Narrower row wins. Done when you can name the row and every file it loaded.
 2. **Read the project.** Open the tokens, theme or global CSS, and one representative component. Done when you can state the type scale, color roles, radius scale, and the component you will reuse. With no project yet, those four go into the plan in [start-here.md](./start-here.md#write-a-one-screen-plan).
 3. **Pick the register.** Brand: marketing, landing, portfolio, where the design is the product. Product: app, dashboard, tool, where the design serves the task. A marketing site for a SaaS is brand; the app behind its login is product. Done when your plan or reply states the register.
-4. **Build in order.** Each layer lands before the next starts:
+4. **Build in layers.** Work through them in this order by default, and return to an earlier layer when a later one exposes a problem:
    1. Structure: real content and hierarchy in the project's components.
    2. Layout: spacing rhythm, section shells, responsive collapse ([surfaces.md](./surfaces.md)).
    3. Type and color ([typography.md](./typography.md), [color.md](./color.md)).

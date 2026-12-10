@@ -13,20 +13,7 @@ A security reviewer reads this PDF for three things: what is enforced, at what n
 
 ## Workflow
 
-Copy this checklist into your reply and tick it off as you go:
-
-```
-Report progress:
-- [ ] 1. Map the system
-- [ ] 2. Find the controls
-- [ ] 3. Record evidence
-- [ ] 4. Read stack versions
-- [ ] 5. Write the report JSON
-- [ ] 6. Check evidence (0 problems)
-- [ ] 7. Render the PDF
-- [ ] 8. Check every page image
-- [ ] 9. Report to the user
-```
+Run the steps in order. Rendering waits until the evidence check reports 0 problems.
 
 **1. Map the system.** Find what serves traffic, in order: CDN or proxy, load balancer, apps, workers, data stores. Read the deploy config: Dockerfile, compose, IaC, platform specs like `vercel.json`, `fly.toml`, `app.yaml`, Terraform, nginx or Caddy. Production config wins over development config. This becomes the `flow` section.
 

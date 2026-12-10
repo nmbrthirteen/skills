@@ -10,8 +10,8 @@ Measure before editing any workflow. Pull per-job and per-step timings from the 
 ```bash
 for id in $(gh run list --status success --limit 5 --json databaseId --jq '.[].databaseId'); do
   gh run view "$id" --json databaseId,jobs --jq '
-    .jobs[] | {
-      run: .databaseId,
+    .databaseId as $run | .jobs[] | {
+      run: $run,
       job: .name,
       sec: ((.completedAt | fromdateiso8601) - (.startedAt | fromdateiso8601)),
       slow_steps: ([.steps[] | {name, sec: ((.completedAt | fromdateiso8601) - (.startedAt | fromdateiso8601))}] | sort_by(-.sec)[:3])
@@ -21,8 +21,8 @@ done
 
 ## Check in order
 
-1. **Cache hits.** A `cache:` line in YAML proves nothing; read install logs for "cache is not found" or "reused 0". Pull requests read caches only from their own branch and the default branch. When CI runs on pull requests alone, nothing seeds the default branch and every new PR installs cold. Add a default-branch job that saves the cache whenever the lockfile changes.
-2. **Worker count.** Hosted runners provide 2 cores on private repos and 4 cores on public repos. Vitest defaults to cores minus one, leaving one serial worker on 2-core private runners. Compare job wall time with summed per-file test time; matching totals prove serial execution. Set the CI worker count explicitly.
+1. **Cache hits.** A `cache:` line in YAML proves nothing; read install logs for "cache is not found" or "reused 0". Pull requests read caches only from their own branch, their base branch, and the default branch. When CI runs on pull requests alone, nothing seeds the default branch and every new PR installs cold. Add a default-branch job that saves the cache whenever the lockfile changes.
+2. **Worker count.** Hosted runner core counts differ between private and public repos and change over time, so print `nproc` in a step before tuning. Test runners size their default worker pool from the core count, and a 2-core runner can end up with one serial worker. Compare job wall time with summed per-file test time; matching totals prove serial execution. Set the CI worker count explicitly.
 3. **One long test step.** Split long suites across a job matrix using the runner's `--shard` flag. Merge shard reports in one final gate job that keeps the original job's exact name. Keeping the old name preserves branch-protection status checks and downstream workflow triggers.
 4. **Wasted runs.** Skip jobs that a diff cannot affect and cap test failures (`--bail` or `--maxFailures`) for fast feedback. Cancel superseded workflow runs on the same pull request with a `concurrency` group.
 5. **Small wins last.** Defer parallel steps, runner swaps, and build caches while one bottleneck dominates wall time.
@@ -63,7 +63,8 @@ jobs:
     if: always()
     runs-on: ubuntu-latest
     steps:
-      - if: ${{ contains(needs.*.result, 'failure') || contains(needs.*.result, 'cancelled') }}
+      # Skipped shards must fail the gate too, or the required check passes with no tests run
+      - if: ${{ needs.test-shard.result != 'success' }}
         run: exit 1
       - run: echo "All shards passed"
 ```
