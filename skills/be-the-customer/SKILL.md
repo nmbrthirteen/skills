@@ -20,11 +20,11 @@ Open the running app at their screen size in a browser you can drive. Use the fi
 
 On landing at each new screen, take one screenshot as the customer's first glance: what stands out, what they'd miss, what looks clickable. After that, read the page from the accessibility snapshot, and click and type by its element refs. Treat anything below the fold as unseen until you scroll to it, even though the snapshot lists it. Never screenshot to find a button or confirm a click landed.
 
-Do each job from start to finish with what they'd really type: long names, their language, real titles. Think out loud in first person about only what's on screen, and note every hesitation. Wait for each page to respond before clicking, and reload after a save to confirm it stuck.
+Do each job from start to finish with what they'd really type: long names, their language, real titles. Keep first-person notes as the customer about only what's on screen, and mark every hesitation. Wait for each page to respond before clicking, and reload after a save to confirm it stuck.
 
 ## 4. Fix the top 5
 
-Step out of the persona. Tie each hesitation to a trait ([TRAITS.md](TRAITS.md) has common pairings). Rank by `blocks`, `slows`, `annoys`, then by cost, with lost input always first. Fix the top 5 with the project's own components. Pricing, policy and new features go to the user to decide.
+Step out of the persona. Tie each hesitation to a trait ([TRAITS.md](TRAITS.md) has common pairings). Rank by `blocks`, `slows`, `annoys`, then cheapest fix first, with lost input always first. Fix the top 5 with the project's own components. Pricing, policy and new features go to the user to decide.
 
 ## 5. Walk again and report
 

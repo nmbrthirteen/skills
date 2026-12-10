@@ -32,7 +32,7 @@ description: Tight prose and copywriting rules for landing pages, product UI cop
 
 ### Product and operator UI
 
-- Buttons and links name the outcome ("Save changes", "Import a CSV"); keep loading labels short and width-stable ("Saving...").
+- Buttons and links name the outcome ("Save changes", "Import a CSV"); keep loading labels short and width-stable ("Saving…").
 - Empty states state what will appear here and offer the single action that populates it.
 - Errors state what failed and the exact next step ("Save failed. Check the API token and retry.").
 - Destructive confirmations name the target object ("Delete job billing-sync?").
@@ -51,4 +51,4 @@ description: Tight prose and copywriting rules for landing pages, product UI cop
 
 ## Pre-handoff pass
 
-Re-read the full draft against every rule here and fix every violation before handoff. When the user flags a new slop pattern, add it to the banned list in the same turn.
+Re-read the full draft against every rule here and fix every violation before handoff. When the user flags a new slop pattern, fix it in the draft and offer to add it to the banned list.
