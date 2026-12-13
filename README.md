@@ -23,6 +23,7 @@ Plugin skills are namespaced, so you call them as `/nika:craft-ui`, `/nika:be-th
 - [ci-speed](./skills/ci-speed): measures GitHub Actions runs and cuts wall-clock duration and billed runner minutes
 - [craft-ui](./skills/craft-ui): design and polish for web interfaces
 - [design-systems](./skills/design-systems): enforces strict component props, semantic tokens, and CI lint gates
+- [seo-kickstart](./skills/seo-kickstart): fixes crawl blockers, then titles, structure, internal links, and AI search visibility
 - [website-security-report](./skills/website-security-report): turns a site's code into a security overview PDF
 - [write-copy](./skills/write-copy): drafts tight UI copy, landing pages, emails, and docs without AI tells
 
