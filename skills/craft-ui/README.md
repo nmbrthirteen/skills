@@ -1,5 +1,11 @@
 # Craft UI
 
+craft-ui designs and polishes web interfaces with your agent.
+
+As devs, we ship whatever the agent's defaults give us. That's why so many apps look the same.
+
+Users notice. Generic UI reads as low effort before they try a single feature.
+
 Design engineering for interfaces that feel finished: direction, references, build, motion, dark mode, responsive, unslop, and ship review. By [Nika Siradze](https://nikusha.com).
 
 Working code is free. Craft UI is the judgment layer after it: concentric radius, motion that earns its time, contrast that holds, copy without generator tells, and paste-ready transitions once the motion decision is yes.

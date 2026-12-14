@@ -1,7 +1,12 @@
 # Website security report
 
-An agent skill that reads a site's code and renders a PDF of the security
-controls it enforces, with every number traced to a line of code.
+website-security-report turns your codebase into a security overview PDF.
+
+As devs, we know our security setup lives somewhere in the code, but nobody has written it down.
+
+When a security team asks what you enforce, guessing a number costs trust.
+
+It finds every control that runs in production and ties each number to the line of code that enforces it.
 
 ![Sample report](./examples/preview.png)
 

@@ -2,6 +2,10 @@
 name: seo-kickstart
 description: Kickstart SEO for a website or web app. Opens the crawl gate, then fixes titles, headings, tables, structured data, Core Web Vitals, internal links, trust signals, backlinks, and AI search visibility on the pages that earn money. Use when launching a site, asking why a site does not rank or show up in ChatGPT or Perplexity, or asking for an SEO audit, setup, or checklist.
 argument-hint: "Optional: domain, money pages, and target queries (e.g. 'acme.dev, /pricing for invoicing software')"
+metadata:
+  category: Shipping
+  icon: search
+  title: "seo-kickstart: SEO Setup Skill for AI Coding Agents"
 ---
 
 # SEO kickstart

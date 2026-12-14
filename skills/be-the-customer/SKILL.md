@@ -2,6 +2,10 @@
 name: be-the-customer
 description: Use the product as its real customers would, notice where they get stuck, then fix what gets in their way. Use when asked to change or review UI or flows from the user's or customer's side, or for a specific customer type.
 argument-hint: "Optional: customer types and/or flows (e.g. 'busy clinic receptionist, booking flow')"
+metadata:
+  category: Product
+  icon: user-round-search
+  title: "be-the-customer: Customer UX Review Skill for AI Agents"
 ---
 
 Use the product the way its real customers would, notice where they get stuck, and fix it for them.

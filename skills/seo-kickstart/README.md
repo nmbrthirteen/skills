@@ -1,6 +1,12 @@
 # SEO kickstart
 
-Opens the crawl gate for search and AI crawlers, then fixes titles, headings, tables, structured data, and internal links on the pages that earn money. Ships the fixes plus a `seo/roadmap.md` for the rest.
+seo-kickstart sets up SEO for your site in one pass.
+
+As devs, we jump to titles and keywords. Often the real problem is that crawlers can't read the page at all.
+
+One wrong robots rule can hide you from Bing, ChatGPT, and Perplexity.
+
+It fixes crawl blockers first, then titles, headings, internal links, and AI search, and leaves a roadmap for the rest.
 
 ## Install
 

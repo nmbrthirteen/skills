@@ -1,6 +1,12 @@
 # Design systems
 
-Enforces design-system boundaries in code with string-literal union props, semantic role tokens, and CI lint gates.
+design-systems makes your agent stick to your design system.
+
+As devs, we write the rules in a doc and expect the agent to follow them. It forgets by the next session.
+
+Every raw hex color and one-off button chips away at a consistent product.
+
+It enforces the rules where agents can't skip them: strict prop types, semantic tokens, and lint rules that fail CI.
 
 ## Install
 
