@@ -1,6 +1,12 @@
 # Be the customer
 
-An agent skill that uses your app as your real customers would, finds where they get stuck, and fixes the top 5 problems.
+be-the-customer looks at your product from a real customer's perspective.
+
+As devs, we think about products in technical terms. In practice, users focus on totally different things.
+
+Even one misplaced button can cause churn.
+
+It walks your app as each type of customer, marks every spot where they hesitate, then fixes the worst five.
 
 ## Install
 

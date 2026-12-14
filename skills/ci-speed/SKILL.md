@@ -1,6 +1,10 @@
 ---
 name: ci-speed
 description: Measure and optimize GitHub Actions and CI pipelines to cut wall-clock duration and billed runner minutes. Use when asked to speed up CI, fix slow GitHub Actions workflows, shard tests, fix cold caches, or lower CI cost.
+metadata:
+  category: Shipping
+  icon: gauge
+  title: "ci-speed: Speed Up GitHub Actions with an AI Agent"
 ---
 
 # CI speed and cost

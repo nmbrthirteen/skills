@@ -1,6 +1,10 @@
 ---
 name: write-copy
 description: Tight prose and copywriting rules for landing pages, product UI copy, emails, blog posts, READMEs, announcements, commits, and release notes. Use when drafting, editing, or reviewing user-facing copy or long-form prose.
+metadata:
+  category: Design
+  icon: type
+  title: "write-copy: Copywriting Skill for AI Agents"
 ---
 
 # Write copy

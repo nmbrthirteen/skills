@@ -1,6 +1,10 @@
 ---
 name: craft-ui
 description: UI design and polish for web interfaces. Use when building a screen, landing page, or dashboard; choosing visual direction, a brand kit, references, or layout variants; unslopping UI that looks generated; adding motion, dark mode, or responsive layout; or reviewing UI before ship.
+metadata:
+  category: Design
+  icon: pen-tool
+  title: "craft-ui: UI Design and Polish Skill for AI Agents"
 ---
 
 # Craft UI

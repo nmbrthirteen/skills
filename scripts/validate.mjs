@@ -65,7 +65,18 @@ for (const skill of skillNames) {
       if (!descMatch || descMatch[1].trim().length < 20) {
         fail(`skills/${skill}/SKILL.md: frontmatter description missing or too short`)
       }
+      // nikusha.com builds each skill page from these, so a new skill needs no site change
+      for (const key of ['category', 'icon', 'title']) {
+        if (!new RegExp(`^metadata:\\n(?:  .+\\n)*  ${key}:\\s*\\S`, 'm').test(`${fm[1]}\n`)) {
+          fail(`skills/${skill}/SKILL.md: frontmatter metadata.${key} is required`)
+        }
+      }
     }
+  }
+
+  if (existsSync(readmeMd)) {
+    const intro = readFileSync(readmeMd, 'utf8').split(/\n## /)[0].split('\n').slice(1).join('\n').trim()
+    if (!intro) fail(`skills/${skill}/README.md: needs intro paragraphs between the title and the first ## heading`)
   }
 
   if (existsSync(evalsPath)) {

@@ -1,6 +1,12 @@
 # Write copy
 
-Drafts and reviews UI copy, landing pages, emails, and docs without AI punctuation or rhetorical tells.
+write-copy keeps your agent's writing short and human.
+
+As devs, we paste whatever copy the agent writes and move on.
+
+Users can tell. Filler, hype words, and long sentences make a product feel generated.
+
+It holds every label, landing page, email, and doc to tight rules: short sentences, active voice, no filler.
 
 ## Install
 

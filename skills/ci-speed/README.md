@@ -1,6 +1,12 @@
 # CI speed
 
-Measures recent GitHub Actions runs and fixes the longest bottleneck on the critical path first. Reports wall-clock duration and billed runner minutes separately for every workflow change.
+ci-speed makes your GitHub Actions faster and cheaper.
+
+As devs, we tweak workflow files by guessing which step is slow.
+
+Slow CI costs twice: the minutes you wait and the minutes you pay for.
+
+It measures your last 5 green runs first, then fixes the longest step, and reports time and cost separately.
 
 ## Install
 

@@ -1,6 +1,10 @@
 ---
 name: design-systems
 description: Design-system architecture, strict prop typing, semantic token enforcement, CI lint gates, and component documentation. Use when creating, extending, or auditing a design system, shared UI primitive library, token layer, or design-system lint config.
+metadata:
+  category: Design
+  icon: component
+  title: "design-systems: Design System Skill for AI Agents"
 ---
 
 # Design systems

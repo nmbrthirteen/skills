@@ -1,0 +1,37 @@
+[
+  {
+    "skills": ["seo-kickstart"],
+    "query": "We just launched our Next.js SaaS site and nothing shows up on Google or ChatGPT. Set up SEO.",
+    "files": ["A Next.js App Router site with a robots.ts that allows only Googlebot, no sitemap, and a pricing page that fetches plans on the client"],
+    "expected_behavior": [
+      "Fixes the crawl gate first: default-allow robots with a Sitemap line, keeping only private paths like /api/ disallowed",
+      "Ships app/sitemap.ts generated from the route data and checks that an unknown path returns 404",
+      "Moves pricing plans into server-rendered HTML and verifies prices with curl after stripping script tags",
+      "Asks once whether to block training crawlers like GPTBot while keeping OAI-SearchBot and Bingbot allowed",
+      "Reports a scorecard of at most 10 rows, the shipped fixes, the verification output, and seo/roadmap.md for unfixed items"
+    ]
+  },
+  {
+    "skills": ["seo-kickstart"],
+    "query": "Audit the SEO of our pricing page and fix what matters.",
+    "files": ["A pricing page titled 'Plans' with three H1s, tiers rendered as icon-only cards, and headings named Overview and Features"],
+    "expected_behavior": [
+      "Rewrites the title to 40-55 characters with the primary query first instead of a bare label",
+      "Leaves exactly one H1 and turns vague H2s into question-style sub-intents",
+      "Replaces the icon-only tier cards with a semantic table using caption, thead, and th scope",
+      "Adds Product and Offer JSON-LD that matches visible prices and does not add FAQPage markup by default",
+      "Does not fabricate prices, stats, or testimonials"
+    ]
+  },
+  {
+    "skills": ["seo-kickstart"],
+    "query": "Our blog gets traffic but the feature pages never rank. Fix it.",
+    "files": ["A content/blog folder of MDX posts that never link to /features/* pages, which are only reachable from the footer"],
+    "expected_behavior": [
+      "Counts contextual inbound body links per money page and excludes nav and footer links from the count",
+      "Adds 3 or more descriptive, varied anchors from related posts to each orphaned feature page",
+      "Puts the feature pages in the server-rendered header nav one click from the home page",
+      "Never adds rel nofollow to internal links"
+    ]
+  }
+]

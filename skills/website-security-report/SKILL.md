@@ -5,6 +5,9 @@ license: MIT
 metadata:
   author: Nika Siradze
   site: https://nikusha.com
+  category: Shipping
+  icon: shield-check
+  title: "website-security-report: Security Overview PDF Skill"
 ---
 
 # Website security report
